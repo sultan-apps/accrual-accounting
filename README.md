@@ -4,13 +4,13 @@
 
 برنامج محاسبة عربي مجاني، في ملف واحد يفتح في المتصفح. ما يحتاج تثبيت ولا تسجيل، ويشتغل على الكمبيوتر والجوال، بالعربي والإنجليزي.
 
-### [▶ جرّب البرنامج الآن](https://suulttan2030-sketch.github.io/accrual-accounting/)
+### [▶ جرّب البرنامج الآن](https://sultan-apps.github.io/accrual-accounting/)
 
 ![لقطة من البرنامج بأرقام تجريبية: الصفحة الرئيسية على الكمبيوتر، وميزان المراجعة على الجوال](screenshot.png)
 
 ## كيف تبدأ
 
-1. افتح [البرنامج من هنا](https://suulttan2030-sketch.github.io/accrual-accounting/)، أو نزّل ملف `index.html` وافتحه في المتصفح.
+1. افتح [البرنامج من هنا](https://sultan-apps.github.io/accrual-accounting/)، أو نزّل ملف `index.html` وافتحه في المتصفح.
 2. اكتب اسم شركتك، وأضف شعارها إذا حبيت، وحدد السنة المالية.
 3. راجع **شجرة الحسابات**، وأضف أو عدّل اللي تحتاجه.
 4. سجّل **القيود اليومية**. البرنامج ما يرحّل القيد إلا إذا تساوى المدين والدائن.
@@ -54,13 +54,13 @@
 
 A free accounting app in a single file that opens in your browser. There is nothing to install and no sign-up, and it works on desktop and mobile, in Arabic and English.
 
-### [▶ Try it now](https://suulttan2030-sketch.github.io/accrual-accounting/)
+### [▶ Try it now](https://sultan-apps.github.io/accrual-accounting/)
 
 ![The app with sample figures: home page on desktop, trial balance on mobile](screenshot-en.png)
 
 ## Getting started
 
-1. [Open the app](https://suulttan2030-sketch.github.io/accrual-accounting/), or download `index.html` and open it in your browser. Press **English** at the top to switch the language.
+1. [Open the app](https://sultan-apps.github.io/accrual-accounting/), or download `index.html` and open it in your browser. Press **English** at the top to switch the language.
 2. Enter your company name, add a logo if you like, and set the fiscal year.
 3. Review the **chart of accounts** and add or edit what you need.
 4. Post **journal entries**. An entry is only posted when debits equal credits.
